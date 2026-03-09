@@ -1,0 +1,5 @@
+Risk,Impact,Owner,Mitigation
+CMS Rule Change,High,Compliance,Update rule engine configuration
+PHI Data Exposure,Critical,Security,Enable encryption & access controls
+Vendor Integration Delay,Medium,Vendor Mgmt,Escalate to steering committee
+Audit Documentation Gap,High,Compliance,Prepare audit evidence repository
